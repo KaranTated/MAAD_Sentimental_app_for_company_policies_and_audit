@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "142065149108",
+    "project_id": "sentimental-5d3d9",
+    "storage_bucket": "sentimental-5d3d9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:142065149108:android:76fb9d5b425d9dc5d2a3e1",
+        "android_client_info": {
+          "package_name": "com.example.cp1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6BKrK5xhlVshDorYxY1bhD02DqA02890"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
